@@ -1,0 +1,56 @@
+# 64-bit engine for Red Orchestra, Darkest Hour and Killing Floor
+
+Built files only, there's no source code here. You need the game itself on Steam.
+
+Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/releases/latest)** page. Grab the one you need:
+
+| File | What it's for |
+|---|---|
+| `ro-engine-...zip` | Red Orchestra: Ostfront 41-45 and Darkest Hour |
+| `kf-engine-...zip` | Killing Floor |
+| `mapport-...zip` | For mappers: moves maps between UT2004, Killing Floor and Red Orchestra |
+| `ro-linux-server-...zip` | Red Orchestra and Darkest Hour servers on Linux |
+| `kf-linux-server-...zip` | Killing Floor servers on Linux |
+
+## Install
+
+1. Close the game, unzip the whole thing somewhere and run `Install.bat`. It finds the game through Steam, or asks where
+   it is.
+2. Start Steam, then start the game with `play-ro.bat`, `play-dh.bat` or `play-kf.bat` in the game's folder. The editor
+   has its own, like `edit-kf.bat`.
+
+It all goes into a new `System64` folder. The game's own files stay as they are, and starting it from Steam still gets you
+the normal game. `Uninstall.bat` takes ours out again.
+
+Windows may say "Windows protected your PC" because the file comes from the internet. Click **More info**, then
+**Run anyway**. The installer is plain text (`enginepatch.ps1`), you can open it in Notepad and see what it does.
+
+## Updating
+
+Run `Update.bat` from the folder you unzipped. It gets the newest version from here. Running the `Install.bat` of a newer
+zip does the same.
+
+## Servers with VAC
+
+You can only play on servers with VAC off. Valve counts changed game DLLs as cheating and a VAC ban is forever, so our
+engine won't join a server that uses VAC. Start the normal game from Steam for those.
+
+Don't copy our files into the game's own `System` folder. That's the normal game, and it does join VAC servers.
+
+## Linux
+
+Steam has native Linux versions of these games, but the zips work on the Windows version. Pick a Proton version in the
+game's Properties > Compatibility, let Steam download it, then run `./linux.sh` from the zip in a terminal and paste the
+launch option it prints into Steam.
+
+Hosting a server on Linux doesn't need Proton. Get the `linux-server` zip and unzip it into the server's folder, the one
+with `Maps` and `System` in it. The readme inside has the rest.
+
+## Found a bug?
+
+Open an [issue](https://github.com/yoyobatty/RO-KF-Engine/issues) and say which game, which map and what you did. If it crashed, add the
+game's log from `System64` (`RedOrchestra.log` or `KillingFloor.log`). Take a look through it first, logs can have your
+Windows user name in them.
+
+The games and their engine belong to Epic Games and Tripwire Interactive. [LICENSES.txt](LICENSES.txt) has the licenses of
+the other things in the zips.
