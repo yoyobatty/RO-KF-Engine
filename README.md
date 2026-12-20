@@ -32,8 +32,10 @@ zip does the same.
 
 ## Servers with VAC
 
-You can only play on servers with VAC off. Valve counts changed game DLLs as cheating and a VAC ban is forever, so our
-engine won't join a server that uses VAC. Start the normal game from Steam for those.
+You can join them like in the normal game. This is a changed engine though, and Valve's rules allow bans for changed game
+DLLs. We don't know of anyone who got one for this, and players say VAC does nothing in these games. Only Valve knows for
+sure, so it's your call. Start the normal game from Steam if you don't want any risk. To get a warning before you join
+one, set `WarnAboutVAC=True` under `[Engine.GameEngine]` in the game's ini in `System64`.
 
 Don't copy our files into the game's own `System` folder. That's the normal game, and it does join VAC servers.
 
