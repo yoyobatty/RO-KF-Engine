@@ -6,11 +6,15 @@ Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/rele
 
 | File | What it's for |
 |---|---|
-| `ro-engine-...zip` | Red Orchestra: Ostfront 41-45 and Darkest Hour |
-| `kf-engine-...zip` | Killing Floor |
+| `ro-engine-windows-...zip` | Red Orchestra: Ostfront 41-45 and Darkest Hour |
+| `kf-engine-windows-...zip` | Killing Floor |
 | `mapport-...zip` | For mappers: moves maps between UT2004, Killing Floor and Red Orchestra |
 | `ro-linux-server-...zip` | Red Orchestra and Darkest Hour servers on Linux |
 | `kf-linux-server-...zip` | Killing Floor servers on Linux |
+| `ro-linux-client-...tar.xz` | Red Orchestra and Darkest Hour on Linux without Proton, still a test |
+| `kf-linux-client-...tar.xz` | Killing Floor on Linux without Proton, still a test |
+| `dh-server-speedup-windows-...zip` | Faster server script for Darkest Hour servers on Windows, still a test |
+| `kf-server-speedup-windows-...zip` | Faster server script for Killing Floor servers on Windows, still a test |
 
 ## Install
 
@@ -44,6 +48,9 @@ Don't copy our files into the game's own `System` folder. That's the normal game
 Steam has native Linux versions of these games, but the zips work on the Windows version. Pick a Proton version in the
 game's Properties > Compatibility, let Steam download it, then run `./linux.sh` from the zip in a terminal and paste the
 launch option it prints into Steam.
+
+There's also a client that runs on Linux without Proton. It's early, few people have tried it. Unpack the `linux-client`
+file into the game's folder and run `bash linux-client.sh` there.
 
 Hosting a server on Linux doesn't need Proton. Get the `linux-server` zip and unzip it into the server's folder, the one
 with `Maps` and `System` in it. The readme inside has the rest.
