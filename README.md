@@ -29,8 +29,8 @@ the normal game. `Uninstall.bat` takes ours out again.
 
 Mods go into `System` like always, with their inis. If a mod's ini is in `System64` too, that one counts.
 
-Darkest Hour: ours and the normal one use the same settings file. If you picked Direct3D 11 in ours, go back to Direct3D 9
-before you start the normal one, or it stops with "Can't find file for package 'D3D11Drv'".
+Darkest Hour: ours and the normal one use the same settings file. If the normal one stops with "Can't find file for package
+'D3D11Drv'", an older version of ours left Direct3D 11 in there. Get the newest one, start it once and close it again.
 
 Windows may say "Windows protected your PC" because the file comes from the internet. Click **More info**, then
 **Run anyway**. The installer is plain text (`enginepatch.ps1`), you can open it in Notepad and see what it does.
