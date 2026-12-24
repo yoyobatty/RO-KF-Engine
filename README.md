@@ -15,6 +15,7 @@ Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/rele
 | `kf-linux-client-...tar.xz` | Killing Floor on Linux without Proton, still a test |
 | `dh-server-speedup-windows-...zip` | Faster server script for Darkest Hour servers on Windows, still a test |
 | `kf-server-speedup-windows-...zip` | Faster server script for Killing Floor servers on Windows, still a test |
+| `kf-server-speedup-linux-...zip` | The same for Killing Floor servers on Linux |
 
 ## Install
 
