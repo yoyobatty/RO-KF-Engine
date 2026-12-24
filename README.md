@@ -11,7 +11,7 @@ Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/rele
 | `mapport-...zip` | For mappers: moves maps between UT2004, Killing Floor and Red Orchestra |
 | `ro-linux-server-...zip` | Red Orchestra and Darkest Hour servers on Linux |
 | `kf-linux-server-...zip` | Killing Floor servers on Linux |
-| `ro-linux-client-...tar.xz` | Red Orchestra and Darkest Hour on Linux without Proton, still a test |
+| `ro-linux-client-...tar.xz` | Red Orchestra on Linux without Proton, still a test. Darkest Hour isn't ready on it yet, use Proton for that one |
 | `kf-linux-client-...tar.xz` | Killing Floor on Linux without Proton, still a test |
 | `dh-server-speedup-windows-...zip` | Faster server script for Darkest Hour servers on Windows, still a test |
 | `kf-server-speedup-windows-...zip` | Faster server script for Killing Floor servers on Windows, still a test |
@@ -27,6 +27,11 @@ Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/rele
 It all goes into a new `System64` folder. The game's own files stay as they are, and starting it from Steam still gets you
 the normal game. `Uninstall.bat` takes ours out again.
 
+Mods go into `System` like always, with their inis. If a mod's ini is in `System64` too, that one counts.
+
+Darkest Hour: ours and the normal one use the same settings file. If you picked Direct3D 11 in ours, go back to Direct3D 9
+before you start the normal one, or it stops with "Can't find file for package 'D3D11Drv'".
+
 Windows may say "Windows protected your PC" because the file comes from the internet. Click **More info**, then
 **Run anyway**. The installer is plain text (`enginepatch.ps1`), you can open it in Notepad and see what it does.
 
@@ -35,12 +40,16 @@ Windows may say "Windows protected your PC" because the file comes from the inte
 Run `Update.bat` from the folder you unzipped. It gets the newest version from here. Running the `Install.bat` of a newer
 zip does the same.
 
+On Linux there's no updater. For the Linux client and server get the new file and unpack it over the old one, your
+settings stay. Stop the game or server first.
+
 ## Servers with VAC
 
 You can join them like in the normal game. This is a changed engine though, and Valve's rules allow bans for changed game
 DLLs. We don't know of anyone who got one for this, and players say VAC does nothing in these games. Only Valve knows for
 sure, so it's your call. Start the normal game from Steam if you don't want any risk. To get a warning before you join
-one, set `WarnAboutVAC=True` under `[Engine.GameEngine]` in the game's ini in `System64`.
+one, set `WarnAboutVAC=True` under `[Engine.GameEngine]` in the game's ini in
+`System64` (for Darkest Hour that's `DarkestHour\System\DarkestHour.ini`).
 
 Don't copy our files into the game's own `System` folder. That's the normal game, and it does join VAC servers.
 
