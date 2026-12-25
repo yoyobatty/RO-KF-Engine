@@ -62,6 +62,9 @@ launch option it prints into Steam.
 There's also a client that runs on Linux without Proton. It's early, few people have tried it. Unpack the `linux-client`
 file into the game's folder and run `bash linux-client.sh` there.
 
+It draws with Direct3D 11 through DXVK. There's also a Vulkan renderer that takes less CPU, you turn it on in Settings >
+Display > Render Device. It's new, so if something looks off, pick Direct3D 11 there again.
+
 Hosting a server on Linux doesn't need Proton. Get the `linux-server` zip and unzip it into the server's folder, the one
 with `Maps` and `System` in it. The readme inside has the rest.
 
