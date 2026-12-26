@@ -1,6 +1,6 @@
-# 64-bit engine for Red Orchestra, Darkest Hour and Killing Floor
+# 64-bit engine for Red Orchestra, Darkest Hour, Killing Floor and UT2004
 
-Built files only, there's no source code here. You need the game itself on Steam.
+Built files only, there's no source code here. You need the game itself, on Steam or for UT2004 any install of it.
 
 Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/releases/latest)** page. Grab the one you need:
 
@@ -8,6 +8,7 @@ Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/rele
 |---|---|
 | `ro-engine-windows-...zip` | Red Orchestra: Ostfront 41-45 and Darkest Hour |
 | `kf-engine-windows-...zip` | Killing Floor |
+| `ut-engine-windows-...zip` | Unreal Tournament 2004, goes on top of 3369 or OldUnreal's 3374 |
 | `mapport-...zip` | For mappers: moves maps between UT2004, Killing Floor and Red Orchestra |
 | `ro-linux-server-...zip` | Red Orchestra and Darkest Hour servers on Linux |
 | `kf-linux-server-...zip` | Killing Floor servers on Linux |
@@ -22,12 +23,15 @@ Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/rele
 1. Close the game, unzip the whole thing somewhere and run `Install.bat`. It finds the game through Steam, or asks where
    it is.
 2. Start Steam, then start the game with `play-ro.bat`, `play-dh.bat` or `play-kf.bat` in the game's folder. The editor
-   has its own, like `edit-kf.bat`.
+   has its own, like `edit-kf.bat`. UT2004 doesn't need Steam running, that one is `play-ut.bat`.
 
-It all goes into a new `System64` folder. The game's own files stay as they are, and starting it from Steam still gets you
+It all goes into a new `System64` folder, `SystemPatched` for UT2004. The game's own files stay as they are, and starting it from Steam still gets you
 the normal game. `Uninstall.bat` takes ours out again.
 
 Mods go into `System` like always, with their inis. If a mod's ini is in `System64` too, that one counts.
+
+UT2004: you can join 3369 and 3374 servers with it, and players on those can join yours. It makes its own settings the
+first time you start it, so set up your name and keys again.
 
 Darkest Hour: ours and the normal one use the same settings file. If the normal one stops with "Can't find file for package
 'D3D11Drv'", an older version of ours left Direct3D 11 in there. Get the newest one, start it once and close it again.
@@ -71,7 +75,7 @@ with `Maps` and `System` in it. The readme inside has the rest.
 ## Found a bug?
 
 Open an [issue](https://github.com/yoyobatty/RO-KF-Engine/issues) and say which game, which map and what you did. If it crashed, add the
-game's log from `System64` (`RedOrchestra.log` or `KillingFloor.log`). Take a look through it first, logs can have your
+game's log from `System64` (`RedOrchestra.log` or `KillingFloor.log`), or `SystemPatched\UT2004.log` for UT2004. Take a look through it first, logs can have your
 Windows user name in them.
 
 The games and their engine belong to Epic Games and Tripwire Interactive. [LICENSES.txt](LICENSES.txt) has the licenses of
