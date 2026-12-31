@@ -23,10 +23,12 @@ Everything is on the **[Releases](https://github.com/yoyobatty/RO-KF-Engine/rele
 1. Close the game, unzip the whole thing somewhere and run `Install.bat`. It finds the game through Steam, or asks where
    it is.
 2. Start Steam, then start the game with `play-ro.bat`, `play-dh.bat` or `play-kf.bat` in the game's folder. The editor
-   has its own, like `edit-kf.bat`. UT2004 doesn't need Steam running, that one is `play-ut.bat`.
+   has its own, like `edit-kf.bat`. UT2004 doesn't need Steam running, that one is `play-ut.bat`. There's a shortcut on
+   your desktop too, like "Killing Floor 64-bit".
 
 It all goes into a new `System64` folder, `SystemPatched` for UT2004. The game's own files stay as they are, and starting it from Steam still gets you
-the normal game. `Uninstall.bat` takes ours out again.
+the normal game. `Uninstall.bat` takes ours out again. It's in the game's `EnginePatch` folder too, so you can delete the
+folder you unzipped.
 
 Mods go into `System` like always, with their inis. If a mod's ini is in `System64` too, that one counts.
 
@@ -41,8 +43,9 @@ Windows may say "Windows protected your PC" because the file comes from the inte
 
 ## Updating
 
-Run `Update.bat` from the folder you unzipped. It gets the newest version from here. Running the `Install.bat` of a newer
-zip does the same.
+Run `update-kf.bat`, `update-ro.bat` or `update-ut.bat` in the game's folder, next to the play ones. It gets the newest
+version from here. If you don't have that file yet, run `Update.bat` from the folder you unzipped or the `Install.bat` of a
+newer zip once.
 
 On Linux there's no updater. For the Linux client and server get the new file and unpack it over the old one, your
 settings stay. Stop the game or server first.
